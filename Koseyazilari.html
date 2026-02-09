@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Arz-ı Hal – Aslan Adam</title>
+  <meta name="description" content="Aslan Adam'ın kişisel köşe yazıları.">
+  <style>
+    :root{
+      --bg:#0f0f10; --text:#e9ecf1; --muted:#a7abb3; --card:#151517; --border:#242428; --brand:#ff3b3b;
+      --container:1000px; --radius:14px; --shadow:0 8px 24px rgba(0,0,0,.35)
+    }
+    *{box-sizing:border-box}
+    body{margin:0; font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial; background:var(--bg); color:var(--text)}
+    a{color:inherit; text-decoration:none}
+    img{max-width:100%; display:block}
+
+    header{position:sticky; top:0; z-index:10; backdrop-filter:saturate(140%) blur(10px);
+      background:linear-gradient(180deg, rgba(15,15,16,.9), rgba(15,15,16,.7)); border-bottom:1px solid var(--border)}
+    .wrap{max-width:var(--container); margin-inline:auto; padding:12px 16px; display:flex; align-items:center; gap:12px}
+    .brand{display:flex; align-items:center; gap:10px; font-weight:800}
+    .badge{width:26px; height:26px; border-radius:8px; background:var(--brand)}
+    .muted{color:var(--muted)}
+
+    main{max-width:var(--container); margin:24px auto; padding:0 16px; display:grid; gap:24px}
+
+    /* Son Yazı */
+    .post{background:var(--card); border:1px solid var(--border); border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow)}
+    .post .media{aspect-ratio:16/9; background:#0c0c0e}
+    .post .content{padding:16px; display:grid; gap:10px}
+    .post .title{font-size:24px; font-weight:800; line-height:1.25}
+    .post .meta{font-size:13px; color:var(--muted)}
+
+    /* Eski Yazılar */
+    h2{font-size:14px; text-transform:uppercase; letter-spacing:.12em; color:var(--muted); margin:0}
+    .grid{display:grid; gap:14px; grid-template-columns:1fr}
+    @media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr)}}
+
+    .card{background:var(--card); border:1px solid var(--border); border-radius:12px; padding:14px; display:grid; gap:8px}
+    .card .t{font-weight:800}
+    .card .d{color:var(--muted); font-size:14px}
+
+    footer{border-top:1px solid var(--border); color:var(--muted); padding:18px 16px; text-align:center}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <span class="badge" aria-hidden="true"></span>
+      <div class="brand">Arz-ı Hal <span class="muted">— Aslan Adam</span></div>
+      <div style="margin-left:auto" class="muted">Kişisel köşe yazıları</div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Son Yazı -->
+    <article class="post">
+      <div class="media"><img src="https://picsum.photos/seed/son/1000/560" alt="Son yazı görseli"></div>
+      <div class="content">
+        <div class="meta">25 Eylül 2025 · Aslan Adam</div>
+        <a href="#" class="title">Lorem ipsum – Boş bir köşe yazısı şablonu</a>
+        <p class="muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam quis risus eget urna mollis ornare vel eu leo. Aenean lacinia bibendum nulla sed consectetur. (Yer tutucu içerik.)</p>
+      </div>
+    </article>
+
+    <!-- Eski Yazılar -->
+    <section>
+      <h2>Eski Yazılar</h2>
+      <div class="grid">
+        <a class="card" href="#">
+          <div class="t">Kısa Not: Sessizliğin Dili</div>
+          <div class="d">Kısa bir pasaj: Zamanın içinde küçük duraklar…</div>
+        </a>
+        <a class="card" href="#">
+          <div class="t">Bir Şehir, Bir Cümle</div>
+          <div class="d">Sokak lambaları altında yürürken zihnin söylediği şeyler.</div>
+        </a>
+        <a class="card" href="#">
+          <div class="t">Küçük Masalar, Büyük Sohbetler</div>
+          <div class="d">Köşe başında bir çay, iki soru ve üç ihtimal.</div>
+        </a>
+        <a class="card" href="#">
+          <div class="t">Rüzgârın Yönü</div>
+          <div class="d">Günün sıradan haberlerinden geriye kalanlar.</div>
+        </a>
+        <a class="card" href="#">
+          <div class="t">Bir Cümlelik Günlük</div>
+          <div class="d">Bugün öğrendiğim tek şey şuydu…</div>
+        </a>
+        <a class="card" href="#">
+          <div class="t">Yol Kenarı Notları</div>
+          <div class="d">Otobüs camından görünen kısa hikâyeler.</div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="y"></span> Arz-ı Hal — Aslan Adam
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
